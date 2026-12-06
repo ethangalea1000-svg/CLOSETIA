@@ -148,3 +148,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .admin-note{border-color:#fed7aa;background:#fffaf5}
 .admin-note h2{color:#9a3412}
 @media(max-width:600px){.admin-panel{padding:17px}.admin-line{flex-direction:column;gap:5px}.admin-line strong{text-align:left}}
+
+/* Passe premium (vidéo app design) : retour sur chaque action, mouvement doux, reduced motion */
+button{transition:transform .12s ease,filter .12s ease,background-color .15s ease,color .15s ease,border-color .15s ease}
+button:active:not(:disabled){transform:scale(.97)}
+nav a,.choice,.colorchoice,.brand-result,.feature,.store-link,.day{transition:background-color .15s ease,border-color .15s ease,transform .15s ease,box-shadow .15s ease}
+.feature:hover{transform:translateY(-3px);box-shadow:0 14px 34px #10182814}
+.modalback{animation:fondu .18s ease}
+.modal{animation:pop .18s ease}
+.notice{animation:monter .2s ease}
+@keyframes fondu{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes monter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
